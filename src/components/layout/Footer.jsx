@@ -56,9 +56,7 @@ function Footer() {
                 </div>
             </div>
 
-            <div className="mx-auto mt-8 max-w-6xl border-t border-white/10 pt-4 text-center text-xs text-white/50">
-                © {new Date().getFullYear()} Tu Nombre. Todos los derechos reservados.
-            </div>
+          
         </footer>
     );
 }
