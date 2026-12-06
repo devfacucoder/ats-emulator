@@ -54,6 +54,7 @@ function Footer() {
                         </a>
                     ))}
                 </div>
+                <span>Version: 0.3.1</span>
             </div>
 
           
