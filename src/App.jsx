@@ -4,6 +4,7 @@ import "./App.css"
 //sections
 import FileLoads from './components/sections/FilesLoads';
 import ViewTexto from './components/sections/ViewTexto';
+import ResumeSections from './components/sections/ResumeSections';
 import JobMatch from './components/sections/JobMatch';
 import Footer from './components/layout/Footer';
 import { ctxViewTexto } from './context/viewTextoContext';
@@ -81,6 +82,8 @@ export function App() {
             <FileLoads />
 
             <ViewTexto />
+
+            <ResumeSections />
 
             <JobMatch />
           </div>
