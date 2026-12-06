@@ -68,14 +68,14 @@ function ResumeSections() {
                 </div>
 
                 {contacto.length > 0 && (
-                    <div className="mb-4 flex flex-wrap gap-2">
+                    <div className="mb-4 flex max-w-full flex-wrap gap-2">
                         {contacto.map(({ icon: Icon, valor }) => (
                             <span
                                 key={valor}
-                                className="flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-xs font-medium text-[#274b63] shadow-sm"
+                                className="flex max-w-full items-center gap-1.5 rounded-full bg-white px-3 py-1 text-xs font-medium text-[#274b63] shadow-sm"
                             >
-                                <Icon className="text-[#4682A9]" />
-                                {valor}
+                                <Icon className="shrink-0 text-[#4682A9]" />
+                                <span className="truncate">{valor}</span>
                             </span>
                         ))}
                     </div>
@@ -86,12 +86,12 @@ function ResumeSections() {
                         {seccionesConContenido.map((key) => (
                             <article
                                 key={key}
-                                className="rounded-xl border border-[#91C8E4] bg-white p-4 shadow-sm"
+                                className="min-w-0 overflow-hidden rounded-xl border border-[#91C8E4] bg-white p-4 shadow-sm"
                             >
                                 <h4 className="mb-2 text-sm font-semibold uppercase tracking-wide text-[#4682A9]">
                                     {SECTION_LABELS[key]}
                                 </h4>
-                                <p className="whitespace-pre-line text-sm leading-relaxed text-gray-700">
+                                <p className="whitespace-pre-line text-sm leading-relaxed text-gray-700 [overflow-wrap:anywhere]">
                                     {sections[key]}
                                 </p>
                             </article>
